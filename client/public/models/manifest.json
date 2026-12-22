@@ -1,0 +1,4 @@
+{
+  "_aciklama": "Prosedürel modellerin yerine kendi GLB modellerini kullanmak için 'models' listesine ekle. Örnek: {\"type\": \"warden\", \"file\": \"warden.glb\", \"scale\": 1}. Desteklenen türler: human, warden, crawler, mannequin, hollow. Ayrıntılar README.md içinde.",
+  "models": []
+}

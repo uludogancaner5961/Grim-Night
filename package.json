@@ -1,0 +1,24 @@
+{
+  "name": "grim-night",
+  "version": "0.1.0",
+  "private": true,
+  "description": "GRIM NIGHT - tarayıcı tabanlı, gerçek zamanlı multiplayer 3D korku oyunu",
+  "type": "module",
+  "workspaces": [
+    "shared",
+    "server",
+    "client"
+  ],
+  "scripts": {
+    "dev": "node tools/dev.mjs",
+    "dev:server": "npm run dev -w server",
+    "dev:client": "npm run dev -w client",
+    "build": "npm run build -w client",
+    "start": "npm run start -w server",
+    "test": "node tools/test.mjs",
+    "check:supabase": "node tools/check-supabase.mjs"
+  },
+  "engines": {
+    "node": ">=22.12"
+  }
+}
